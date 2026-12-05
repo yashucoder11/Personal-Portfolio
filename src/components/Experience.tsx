@@ -54,7 +54,7 @@ export const Experience: React.FC = () => {
                   <div className="space-y-1.5 min-w-0">
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-400 text-[10px] font-mono font-bold tracking-wider uppercase shadow-sm">
                       <span className="w-1.5 h-1.5 rounded-full bg-blue-400" />
-                      Software Engineering
+                      Startup
                     </span>
                     <h3 className="text-xl sm:text-3xl font-black text-white font-heading tracking-wide uppercase">
                       Shritek Innovations
@@ -69,7 +69,7 @@ export const Experience: React.FC = () => {
                     <div className="flex items-center gap-2">
                       <Building2 className="w-4 h-4 text-orange-500 shrink-0" />
                       <h4 className="text-xl font-extrabold text-orange-400 font-heading">
-                        Software Engineer
+                        Software Developer Intern
                       </h4>
                     </div>
                   </div>
